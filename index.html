@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mega Navbar Reutilizável - Plano B</title>
+
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+    }
+    .navbar {
+      background-color: #282c34;
+      color: white;
+      padding: 1rem;
+      min-height: 40px;
+    }
+    .container {
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="root"></div>
+
+  <script type="text/babel">
+
+    function Navbar() {
+      return (
+        <nav className="navbar">
+          {/* O conteúdo da barra de navegação entrará aqui nos próximos passos */}
+        </nav>
+      );
+    }
+
+    function App() {
+      return (
+        <div>
+          {/* Renderizando o componente Navbar dentro do App */}
+          <Navbar />
+
+          <div className="container">
+            <h1>Nosso App React está rodando!</h1>
+            <p>Seu ambiente do Plano B está configurado e pronto para os próximos passos.</p>
+          </div>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+
+  </script>
+
+</body>
+</html>
